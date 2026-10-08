@@ -1,0 +1,101 @@
+# =========================
+# 🚀 CORE (Node / JS)
+# =========================
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+brag-output/
+brag/
+brag-output-2026-10-03-110500/
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# ⚙️ MONOREPO / TURBO
+# =========================
+.turbo/
+pnpm-lock.yaml
+
+# =========================
+# 🧪 TEST / COVERAGE
+# =========================
+coverage/
+.nyc_output/
+*.lcov
+
+# =========================
+# 🌍 ENV FILES
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# 🐳 DOCKER / INFRA
+# =========================
+docker-data/
+*.pid
+*.seed
+
+# Kafka / Zookeeper local data (VERY IMPORTANT)
+kafka-logs/
+zookeeper-data/
+zookeeper-log/
+
+# =========================
+# 🧠 DATABASES (future)
+# =========================
+*.sqlite
+*.db
+
+# =========================
+# 🖥️ OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🧑‍💻 IDE / EDITOR
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# 📦 PACKAGE MANAGERS
+# =========================
+.pnpm-store/
+.npm/
+
+# =========================
+# 📁 CACHE / TEMP
+# =========================
+.cache/
+.parcel-cache/
+.tmp/
+temp/
+
+# =========================
+# ⚡ FRAMEWORK BUILDS
+# =========================
+.next/
+.nuxt/
+out/
+dist/
+
+# =========================
+# 🔒 SECURITY
+# =========================
+*.pem
+*.key
+
+# =========================
+# 📊 MISC
+# =========================
+report.*.json
